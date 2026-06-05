@@ -1,35 +1,58 @@
-## Hey there 😎
 
-<!--
-**shanmukh666/shanmukh666** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-🌈 About Me:-
-✦ Curious developer who loves turning ideas into projects
-✦ Exploring AI, Data Science, Machine Learning & Web Development
-✦ Learning something new every day
-✦ Focused on growth, creativity, and consistency
+# Hi there 👋, I'm Shannu
 
-🚀 Currently:-
-🟢 Building real-world projects
-🟢 Practicing Data Structures & Algorithms
+### 🌈 About Me
+✦ Curious developer passionate about transforming ideas into impactful projects  
+✦ Exploring Artificial Intelligence, Data Science, Machine Learning, and Web Development  
+✦ Constant learner who enjoys discovering new technologies and solving challenging problems  
+✦ Focused on growth, creativity, and building meaningful solutions  
 
-🛠 Toolbox:-
-🐍 Python • ⚛ React • 🗄 SQL
-📊 Power BI • 🤖 Machine Learning • 📈 Data Analytics
-🔧 Git • GitHub • 🎨 VS Code
+---
 
-⚡ Fun Bits:-
-🌙 Night learner
-🎧 Code + Music = Productivity
-📚 Loves self-improvement books
-💡 Always experimenting with new ideas
+### 🚀 Currently
+🟢 Building real-world AI and Data Science projects  
+🟢 Strengthening Data Structures & Algorithms skills  
+🟢 Exploring Deep Learning, Generative AI, and MLOps  
+🟢 Enhancing full-stack development capabilities  
 
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Toolbox
+
+#### Programming & Databases
+🐍 Python • 🗄️ SQL
+
+#### Data Science & AI
+📊 Data Analytics • 🤖 Machine Learning • 🧠 Deep Learning • 📈 Power BI
+
+#### Web Development
+⚛️ React • 🌐 HTML • 🎨 CSS • JavaScript
+
+#### Tools & Platforms
+🔧 Git • GitHub • 💻 VS Code • Jupyter Notebook
+
+---
+
+### 📚 Areas of Interest
+🔹 Artificial Intelligence  
+🔹 Data Science  
+🔹 Machine Learning  
+🔹 Predictive Analytics  
+🔹 Generative AI  
+🔹 Web Development  
+
+---
+
+### ⚡ Fun Facts
+🌙 Night learner and productivity enthusiast  
+🎧 Coding with music keeps me focused  
+📚 Enjoy reading self-improvement and technology books  
+💡 Always experimenting with new ideas and side projects  
+🚀 Believe in learning by building
+
+---
+
+### 📈 Motto
+> "Consistency compounds. Small improvements every day lead to extraordinary results."
+
+⭐ Thanks for visiting my profile!
